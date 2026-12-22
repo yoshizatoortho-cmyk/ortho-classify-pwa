@@ -13,7 +13,7 @@
   - PACSモニター撮影向けの明度・コントラスト・90°回転補正
 - **Vision AI 連携＋デモモード**
   - **デモモード**：APIキー不要で5種類の臨床サンプルX線症例（転子部 Type I 3-part B / Type II 逆斜 / 頚部 31B2.1 / 橈骨遠位端 2R3A2.2 / 足関節 44B2.1）を即座に体験可能
-  - **実画像解析**：設定画面から Google Gemini Vision API（`gemini-2.5-flash` / `gemini-2.5-pro`）または OpenAI Vision API（`gpt-4o` / `gpt-4.1`）のAPIキーを設定すると、撮影した実画像を直接解析可能
+  - **実画像解析**：設定画面から Google Gemini Vision API（`gemini-3.8-flash` / `gemini-2.5-pro`）または OpenAI Vision API（`gpt-4o` / `gpt-4.1`）のAPIキーを設定すると、撮影した実画像を直接解析可能
 - **医師による確認・手動修正 & ローカル履歴**
   - AI判定結果に対して隣接分類へのワンタップ修正・匿名化メモ追加・所見テキストコピー・端末内履歴保存（JSONエクスポート対応）
 - **分類クイックガイド（オフライン対応）**
