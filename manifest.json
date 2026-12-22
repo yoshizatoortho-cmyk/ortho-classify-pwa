@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "OrthoLens — 骨折X線 AO・中野3DCT分類",
+  "short_name": "OrthoLens",
+  "description": "スマホカメラでレントゲン写真を撮影し、部位とAO/OTA分類（大腿骨転子部骨折は中野3D-CT分類）を自動判定する整形外科読影支援PWAアプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1016",
+  "theme_color": "#0b7a75",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
